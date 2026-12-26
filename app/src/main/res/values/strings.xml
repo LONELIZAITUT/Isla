@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Isla Dinámica</string>
+
+    <string name="brand_subtitle">Protección local activa</string>
+    <string name="brand_subtitle_system">Alertas mixtas activas</string>
+    <string name="island_cd">Isla Dinámica interactiva</string>
+    <string name="backdrop_cd">Fondo abstracto de cristal oscuro</string>
+
+    <string name="only_in_island_title">Solo en la Isla</string>
+    <string name="only_in_island_desc">Silencia las notificaciones locales de la app y muéstralas únicamente dentro de la isla.</string>
+    <string name="compliance_title">Modo compatible con Google Play</string>
+    <string name="compliance_body">Para mantener la app elegible en el Programa de Creadores de Google Play, no intercepta notificaciones de otras apps mediante servicios del sistema. Aquí gestionas la bóveda interna de la isla, sesiones de enfoque y enlaces rápidos para silenciar apps manualmente desde Android.</string>
+    <string name="open_android_notifications">Ajustes de Android</string>
+    <string name="open_dnd_settings">No molestar</string>
+
+    <string name="notification_channel_name">Alertas de Isla Dinámica</string>
+    <string name="notification_channel_desc">Notificaciones locales opcionales cuando una regla permite aviso del sistema.</string>
+    <string name="send_test_alert">Enviar alerta de prueba</string>
+    <string name="new_rule">Nueva regla</string>
+    <string name="reset_style">Restablecer estilo predeterminado</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_mark_read">Leída</string>
+    <string name="action_dismiss">Descartar</string>
+    <string name="action_clear_read">Limpiar leídas</string>
+</resources>

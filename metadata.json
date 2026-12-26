@@ -1,0 +1,6 @@
+{
+  "name": "Isla Dinámica",
+  "description": "Bóveda de alertas privadas, actividades en vivo y accesos directos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
